@@ -1,0 +1,30 @@
+[*]
+[*] GTKWave Analyzer v4.0.0-prealpha (e40ba79) (w)1999-2022 BSI
+[*] Sun Nov 29 22:37:00 2026
+[*]
+[dumpfile] "/foss/designs/curso-rtl-gds-sky130/labs/lab03-verif/build/dump.vcd"
+[dumpfile_mtime] "Sun Nov 29 22:35:05 2026"
+[dumpfile_size] 3043
+[savefile] "/foss/designs/curso-rtl-gds-sky130/labs/lab03-verif/entrega/onda_bug.gtkw"
+[timestart] 0
+[size] 1000 663
+[pos] -1 -63
+*-18.396730 -1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[treeopen] tb_semaphore.
+[sst_width] 276
+[signals_width] 110
+[sst_expanded] 1
+[sst_vpaned_height] 172
+@28
+tb_semaphore.dut.clk
+tb_semaphore.dut.state[1:0]
+@22
+tb_semaphore.dut.cnt[7:0]
+@28
+tb_semaphore.dut.green
+tb_semaphore.dut.yellow
+tb_semaphore.dut.red
+@29
+tb_semaphore.dut.ped_req
+[pattern_trace] 1
+[pattern_trace] 0
