@@ -16,7 +16,8 @@ module semaforo #(
     parameter integer CW       = 8    // ancho del contador (ojo: MinyPLD = 80 LE)
 )(
     input  wire clk,
-    input  wire rst_n,                // reset asíncrono, activo en bajo
+    input  wire rst_n,
+    input  wire ped_req,               // reset asíncrono, activo en bajo
     output reg  red,
     output reg  yellow,
     output reg  green
@@ -51,13 +52,15 @@ module semaforo #(
             default:  next_state = S_GREEN;
         endcase
     end
-
+    
+wire avanza = (cnt == limit - 1'b1) || (ped_req && state == S_GREEN);
+    
     // ---- Registro de estado + contador --------------------------------
     always @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
             state <= S_GREEN;
             cnt   <= {CW{1'b0}};
-        end else if (cnt == limit - 1'b1) begin
+        end else if (avanza) begin
             state <= next_state;      // se acabó el tiempo: avanza
             cnt   <= {CW{1'b0}};
         end else begin
