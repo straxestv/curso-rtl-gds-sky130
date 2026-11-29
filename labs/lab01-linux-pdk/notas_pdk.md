@@ -1,6 +1,6 @@
 # Notas del PDK · Lab01
 
-**Nombre:** 
+**Nombre:*Eddie Ramferi Godos Marcial* 
 **PDK_ROOT que usé:** 
 **Versión del PDK (hash de `ciel ls`):** 
 
